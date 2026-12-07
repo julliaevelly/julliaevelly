@@ -3,7 +3,7 @@
     
 ### Sobre mim
 
-Graduada em **Análise e Desenvolvimento de Sistemas** (UNIP) e cursando MBA em **Análise de Dados com BI e Big Data** (Cruzeiro do Sul Virtual).
+Técnologa em **Análise e Desenvolvimento de Sistemas** (UNIP) e cursando MBA em **Análise de Dados com BI e Big Data** (Cruzeiro do Sul Virtual).
 
 Trabalho com conferência, organização e consolidação de informações para relatórios de fechamento mensal em Power BI e Excel. Desenvolvo projetos próprios para aprofundar meus conhecimentos em SQL, modelagem de dados e visualização de indicadores.
 
