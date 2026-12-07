@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,20&height=200&section=header&text=Jullia%20Evelly&fontSize=48&fontColor=ffffff&desc=Dados%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20SQL&descSize=18&descAlignY=65" />
-</p>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:344c96,100:7a4d7a&height=200&section=header&text=Jullia%20Evelly&fontSize=48&fontColor=ffffff&desc=Dados%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20SQL&descSize=18&descAlignY=65" />
+    
 ### Sobre mim
 
 Graduada em **Análise e Desenvolvimento de Sistemas** (UNIP) e cursando MBA em **Análise de Dados com BI e Big Data** (Cruzeiro do Sul Virtual).
